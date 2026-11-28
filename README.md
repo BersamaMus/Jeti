@@ -58,3 +58,7 @@ which is fine for trying them out but must not be published.
 
 The apps release the same way: tag `v<version>`, attach `<App>-Setup.exe` and,
 for an Android app, its APK.
+
+## Licence
+
+Jeti is free software, released under the [GNU General Public License v3.0](LICENSE): you may use, change and share it, as long as what you share stays under the same licence.
