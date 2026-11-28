@@ -2,6 +2,26 @@
 
 The launcher that installs and updates BersamaMus apps on Windows and Android. Built with Flutter.
 
+## Download
+
+**Windows 10 and 11:** get `Jeti-Setup.exe` from the
+[latest release](../../releases/latest), or from [bersamamus.com](https://bersamamus.com).
+Windows may warn that the installer is from an unknown publisher. Click
+**More info**, then **Run anyway**.
+
+**Android 7 and up:** get `Jeti.apk` from the same release. The first time,
+Android asks you to let your browser install apps, and later to let Jeti install
+the apps it downloads.
+
+On Windows, Jeti opens maximized the first time, then at the size and place you
+left it.
+
+**Private:** Jeti collects nothing. It only goes online to read the list of apps
+from bersamamus.com, to ask GitHub which versions are newest, and to download
+what you install. See the [privacy policy](https://bersamamus.com/jeti/privacy).
+
+## Building
+
 ```sh
 flutter run -d windows                                            # against bersamamus.com/apps.json
 flutter run -d windows --dart-entrypoint-args=--catalog=C:\BersamaMusWebsite\dist\apps.json
@@ -53,8 +73,9 @@ disturb it.
 The APK is signed with the key `android/key.properties` describes (not in git),
 `C:\Users\musta\jeti-release.jks`. **Keep a backup of both.** An APK signed with
 any other key can't update an installed Jeti; people would have to uninstall it
-first. Without `key.properties`, release builds are signed with the debug key,
-which is fine for trying them out but must not be published.
+first. Without a usable `key.properties`, `flutter build apk --release` stops
+with an error; set `JETI_DEBUG_SIGNED_RELEASE=1` to sign one with the debug key
+for trying it out, and never publish that APK.
 
 The apps release the same way: tag `v<version>`, attach `<App>-Setup.exe` and,
 for an Android app, its APK.

@@ -35,6 +35,9 @@ Compression=lzma2
 SolidCompression=yes
 ; Closes a running Jeti before updating it.
 CloseApplications=yes
+; Jeti's single-instance mutex (windows/runner/main.cpp), so setup knows
+; when it's running.
+AppMutex=Jeti.SingleInstance
 
 [Tasks]
 Name: "desktopicon"; Description: "{cm:CreateDesktopIcon}"; GroupDescription: "{cm:AdditionalIcons}"; Flags: unchecked

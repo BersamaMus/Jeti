@@ -28,6 +28,10 @@ class FlutterWindow : public Win32Window {
 
   // The Flutter instance hosted by this window.
   std::unique_ptr<flutter::FlutterViewController> flutter_controller_;
+
+  // Whether the window was maximized when last closed, or this is the first
+  // launch, so it opens that way.
+  bool show_maximized_ = false;
 };
 
 #endif  // RUNNER_FLUTTER_WINDOW_H_

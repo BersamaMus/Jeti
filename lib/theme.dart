@@ -1,11 +1,11 @@
 import 'package:flutter/material.dart';
 
-/// Jeti's palette: near-black surfaces with a hint of green, and a green
-/// accent for what to press (Install, Update) and what's new.
+/// Jeti's palette: the black surfaces all the BersamaMus apps share, and a
+/// green accent for what to press (Install, Update) and what's new.
 abstract final class AppColors {
-  static const background = Color(0xFF090C0A);
-  static const surface = Color(0xFF111613);
-  static const surfaceHigh = Color(0xFF1A211C);
+  static const background = Color(0xFF000000);
+  static const surface = Color(0xFF0F0F0F);
+  static const surfaceHigh = Color(0xFF1C1C1C);
   static const accent = Color(0xFF4ADE80);
 
   /// Text and icons on the accent colour.
@@ -14,11 +14,11 @@ abstract final class AppColors {
   /// Accent-tinted fill for secondary buttons and the update banner.
   static const accentSoft = Color(0x2E4ADE80);
   static const accentFaint = Color(0x144ADE80);
-  static const danger = Color(0xFFF87171);
-  static const textSecondary = Color(0xFFA9B3AC);
+  static const danger = Color(0xFFF05252);
+  static const textSecondary = Color(0xFFADADAD);
 
   /// Still 4.5:1 on [surface], as small text needs.
-  static const textTertiary = Color(0xFF85908A);
+  static const textTertiary = Color(0xFF858585);
   static const divider = Color(0x14FFFFFF);
   static const outline = Color(0x26FFFFFF);
 }
